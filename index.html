@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Noted</title>
+<meta name="claude:search" content="Noted is a daily logic puzzle dressed as a social media thread. Pigeons post claims about each other, some are lying, and you mark each post true or false; only one answer fits. Three threads a day plus random ones. Also known as a knights and knaves or truth-teller and liar puzzle.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Three threads a day. Some of the pigeons in them are lying. Put a note on every false post.">
+<meta property="og:title" content="Noted: some of these pigeons are lying">
+<meta property="og:description" content="Three threads a day. Put a note on every false post. There is always exactly one answer.">
+<meta property="og:image" content="https://thepiterof.github.io/noted/card.png">
+<meta property="og:url" content="https://thepiterof.github.io/noted/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#c9d4ea">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect x='3' y='5' width='26' height='22' rx='4' fill='%23ffd72e'/><path d='M9 12h14M9 18h9' stroke='%23191b28' stroke-width='3' stroke-linecap='round'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header>
+    <h1>Noted</h1>
+    <p id="day"></p>
+  </header>
+  <p id="intro">Some of these pigeons are lying. Mark every post true or false. Only one answer fits.</p>
+  <nav id="tabs" aria-label="Threads"></nav>
+  <main id="thread"></main>
+  <div id="bar"><p id="msg" role="status"></p><button class="main" id="publish">Publish notes</button></div>
+  <section id="result" hidden>
+    <h2 id="headline"></h2>
+    <div id="score"></div>
+    <a class="main" id="post" target="_blank" rel="noopener">Post your score on X</a>
+    <button id="copy" class="plain">Copy score</button>
+    <div id="ask">
+      <h3>Start an argument</h3>
+      <blockquote id="riddle"></blockquote>
+      <a class="line" id="askpost" target="_blank" rel="noopener">Ask your followers</a>
+      <button id="reroll" class="plain">Another one</button>
+    </div>
+    <p id="next"></p>
+    <button id="more" class="plain">Keep playing with random threads</button>
+  </section>
+</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
